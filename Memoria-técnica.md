@@ -18,3 +18,7 @@ Se necesita tener instalado:
 **Arquitectura del sistema**
 
 Inicialmente se creó en local, se han ido haciendo pruebas en local y finalmente se ha subido al servidor AWS de amazon
+
+**Diagrama de tablas de la BD**
+
+![](https://cloud.githubusercontent.com/assets/19407082/26501391/d075bea0-4239-11e7-92c7-5c226b9d0925.png)
