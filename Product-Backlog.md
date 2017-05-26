@@ -1,4 +1,4 @@
-Product Backlog
+
 
 1. Los cliente se tienen que poder conectar e identificarse, con uno o distintos sistemas abiertos como OAuth (facebook). Si no queda más remedio se puede hacer con cuentas propias pero se quiere evitar el mantenimiento de usuarios y contraseñas.
 
