@@ -50,7 +50,8 @@ Cada libro contiene:
 - Nombre
 - Portada
 - Autor
-- Contenido.* 		
+- Contenido.*
+	
 *Lugar donde el usuario agrega a su libro el documento escrito en otro formato, por ejemplo, pdf o epub.
 
 3- Géneros: El usuario puede elegir uno o varios géneros para etiquetar su libro.
