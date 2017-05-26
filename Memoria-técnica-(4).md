@@ -4,8 +4,7 @@ Para ello hemos usado el virtualenv:
  
 Primero dentro del proyecto Django escribimos los siguientes comandos:
 
-django-admin.py startproject socialproject
-sudo pip install social-auth-app-django 
+sudo pip install social-auth-app-django |
 sudo pip install python-social-auth
 
 Éste último comando es la librería, que además contiene los permisos y permite iniciar sesión con Facebook.
