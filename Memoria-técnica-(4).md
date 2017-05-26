@@ -29,3 +29,19 @@ SOCIAL_AUTH_LOGIN_REDIRECT_URL
 
 Una vez tenemos indicado estos elementos, deberemos modificar las URL’s para que tengamos nuestro link de Iniciar sesión, cerrar sesión. Además en la Home.html se crea un panel en la parte superior derecha con el nombre de usuario logueado y la opción de cerrar sesión.
 Tenemos una pequeña incidencia con el log in, ya que, queda registrada la entrada a la pagina vía Facebook, pero ni la url ni nada indica que un usuario con nombre esté dentro de Booker.
+
+**Log in de usuarios**
+
+Los usuarios que no quieran iniciar sesión a través de Facebook, podrán registrarse por medio de un log in ordinario mediante un nombre y una contraseña.
+
+![](https://cloud.githubusercontent.com/assets/19407082/26503963/0bf8b67c-4243-11e7-9563-ee9a07fbfa3e.png)
+
+Tecnología usada para la creación del log in:
+
+sudo pip install django-registration
+
+**Log out**
+
+El usuario que decida salir, siempre podrá volver a entrar
+
+![](https://cloud.githubusercontent.com/assets/19407082/26504032/47e9e9ee-4243-11e7-8d6c-c5a7c6f7a403.png)
