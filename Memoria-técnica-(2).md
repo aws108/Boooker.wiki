@@ -42,3 +42,19 @@ Semana 4:
 - Puesta en producción
 
 **Kanban**
+
+Semana 1:
+
+![](https://cloud.githubusercontent.com/assets/19407082/26502351/d2f126f8-423c-11e7-8baa-d607728f750c.png)
+
+Semana 2:
+
+![](https://cloud.githubusercontent.com/assets/19407082/26502371/e46c3936-423c-11e7-87bf-7bb6614b67fe.png)
+
+Semana 3:
+
+![](https://cloud.githubusercontent.com/assets/19407082/26502652/e753ac82-423d-11e7-98d7-dabf14e24aac.png)
+
+Semana 4:
+
+![](https://cloud.githubusercontent.com/assets/19407082/26502642/d0c007fe-423d-11e7-9692-3fd0437723ff.png)
