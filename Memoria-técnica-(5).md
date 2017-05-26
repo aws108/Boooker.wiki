@@ -28,5 +28,4 @@ La idea es que se pueda identificar a primera vista que nuestra web trata de lib
 
 La idea del nombre viene por la búsqueda de una palabra que fuera fácil de recordar y fácil de pronunciar para todas las personas que estén potencialmente interesadas en escribir o leer libros.
 
-![](https://cloud.githubusercontent.com/assets/19407082/26504762/29fe8626-4246-11e7-9f0d-b50ce42d59fe.png)
 ![](https://cloud.githubusercontent.com/assets/19407082/26504764/3037419a-4246-11e7-97d1-edb8297d61ee.png)
