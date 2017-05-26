@@ -44,3 +44,23 @@ sudo pip install django-registration
 El usuario que decida salir, siempre podrá volver a entrar
 
 ![](https://cloud.githubusercontent.com/assets/19407082/26504032/47e9e9ee-4243-11e7-8d6c-c5a7c6f7a403.png)
+
+**Bootstrap**
+
+Para el diseño de Booker se ha usado la tecnología bootstrap aplicable a Django. Para ello se ha debido instalar boostrap de la siguiente manera:
+
+sudo pip install django-bootstrap3
+
+Una vez instalado Boostrap, en las paginas de los templates se va añadiendo el siguiente código:
+
+{% load bootstrap3 %}
+{% bootstrap_css %}
+{% bootstrap_javascript %}
+{% bootstrap_messages %}
+
+De esta manera, podemos aplicar las pertinentes clases de bootstrap, así como css o cualquier elemento javascript.
+
+**La web responsive**
+
+Booker debía ser responsive, ya que dispone de usuarios que pueden usar diferentes formatos para leer una publicación, por lo que se debe poder leer en móvil, tablet u ordenador. 
+Desde la pagina de entrada hasta la lectura de una publicación pasan por un formato responsive.
