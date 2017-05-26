@@ -37,7 +37,6 @@ Los usuarios que no quieran iniciar sesión a través de Facebook, podrán regis
 ![](https://cloud.githubusercontent.com/assets/19407082/26503963/0bf8b67c-4243-11e7-9563-ee9a07fbfa3e.png)
 
 Tecnología usada para la creación del log in:
-
 sudo pip install django-registration
 
 **Log out**
