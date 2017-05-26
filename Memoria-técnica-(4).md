@@ -1,0 +1,32 @@
+**Log in Facebook**
+
+Para ello hemos usado el virtualenv:
+ 
+Primero dentro del proyecto Django escribimos los siguientes comandos:
+
+django-admin.py startproject socialproject
+sudo pip install social-auth-app-django 
+sudo pip install python-social-auth
+
+Éste último comando es la librería, que además contiene los permisos y permite iniciar sesión con Facebook.
+En las setting de nuestro proyecto hay que indicar que nuestra aplicación va a contener esta app de redes sociales.
+
+Una vez hecho, se debe migrar, lo que hará que nos aparezca en el panel de administración el apartado Python Social Auth.
+Para habilitar el Log In del Facebook, hay que registrar la app en developers.facebook.com
+
+En la pagina https://developers.facebook.com/ hay que darle al botón “Entrar” para iniciar sesión como si de una cuenta personal de Facebook se tratase. Dentro del panel de control se obtienen el AppId y el AppSecret. En el panel de control también: Settings/Advanced, se deben configurar las URL para que facebook se redirija  una vez que haya concluido con el proceso de autenticación.
+
+La Url que nosotros hemos puesto es la 127.0.0.1:8000.
+En el settings.py tenemos que agregar una nueva variable que le especifica a Django cuáles serán los servicios que usará para autenticar usuarios. Esta es AUTHENTICATION_BACKENDS.
+
+En el settings.py tenemos que agregar las llaves que Facebook nos dio con sus respectivas variables y una variable que le indique a python-social-auth cual será la URL a la que se redirigirá la petición una vez que el proceso de autenticación haya concluido exitosamente. 
+Este código es:
+ 
+SOCIAL_AUTH_FACEBOOK_KEY
+
+SOCIAL_AUTH_FACEBOOK_SECRET
+
+SOCIAL_AUTH_LOGIN_REDIRECT_URL
+
+Una vez tenemos indicado estos elementos, deberemos modificar las URL’s para que tengamos nuestro link de Iniciar sesión, cerrar sesión. Además en la Home.html se crea un panel en la parte superior derecha con el nombre de usuario logueado y la opción de cerrar sesión.
+Tenemos una pequeña incidencia con el log in, ya que, queda registrada la entrada a la pagina vía Facebook, pero ni la url ni nada indica que un usuario con nombre esté dentro de Booker.
