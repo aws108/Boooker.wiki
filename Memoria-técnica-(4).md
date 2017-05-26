@@ -67,3 +67,7 @@ De esta manera, podemos aplicar las pertinentes clases de bootstrap, así como c
 
 Booker debía ser responsive, ya que dispone de usuarios que pueden usar diferentes formatos para leer una publicación, por lo que se debe poder leer en móvil, tablet u ordenador. 
 Desde la pagina de entrada hasta la lectura de una publicación pasan por un formato responsive.
+
+**Navegación**
+
+La navegación debía ser simple y directa, y eso es lo que se ha conseguido. Una pagina totalmente gráfica, sencilla e intuitiva.
