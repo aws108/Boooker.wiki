@@ -40,3 +40,5 @@ Semana 4:
 - Diseño de la interfície gráfica
 - El usuario puede editar y borrar libros y capítulos
 - Puesta en producción
+
+**Kanban**
