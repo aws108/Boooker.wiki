@@ -14,3 +14,4 @@ Inicialmente se creó en local, se han ido haciendo pruebas en local y finalment
 
 **Diagrama de tablas de la BD**
 
+![](https://cloud.githubusercontent.com/assets/19407092/26521024/df1f9476-42de-11e7-9f1c-353638a26086.png)
