@@ -1,4 +1,4 @@
-** ¿Qué es Booker?**
+**¿Qué es Booker?**
 
 El proyecto basado en Django se llama Booker. Se trata de un portal donde poder leer libros gratuitamente, compartirlos y comentar con otros usuarios tus opiniones. También se podrán subir publicaciones, así como descargar las de otros usuarios. 
 
