@@ -1,6 +1,4 @@
 
-**Licencias y derechos de autor**
-
 Este proyecto se aprovecha del uso de publicaciones de dominio público y de todo autor que prefiera publicar su obra sin ánimo de lucro con el fin que prefiera: divulgación, hobby, etc.
 
 Booker se reserva el derecho a eliminar cualquier publicación que no se ajuste a las normativas publicadas en la página FAQ, dónde se explica detalladamente cuáles son los pasos a seguir para poder publicar una obra o cualquier texto divulgativo. Booker reserva el derecho de autoría todo usuario registrado que envíe una obra.
