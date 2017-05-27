@@ -18,4 +18,4 @@ Cada libro contiene:
 4- Capítulos: Cada libro puede contener varios capítulos y cada capítulo puede tener una largura diferente.
 
 
-*Lugar donde el usuario agrega a su libro el documento escrito en otro formato, por ejemplo, pdf o epub.
+_*Lugar donde el usuario agrega a su libro el documento escrito en otro formato, por ejemplo, pdf o epub._
