@@ -1,4 +1,4 @@
-**Bootstrap**
+
 
 Para el diseño de Booker se ha usado la tecnología bootstrap aplicable a Django. Para ello se ha debido instalar boostrap de la siguiente manera:
 
