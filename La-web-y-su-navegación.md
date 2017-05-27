@@ -30,4 +30,5 @@ La navegación debía ser simple y directa, y eso es lo que se ha conseguido. Un
 ##Elementos "deprecated"
 
 **Buscador de libros y comentarios en los libros**
+
 Lo que hemos encontrado hasta el momento estaban deprecated con la versión Django 1.11
