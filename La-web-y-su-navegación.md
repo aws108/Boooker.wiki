@@ -32,34 +32,32 @@ Esta última imagen nos indica que ya estamos dentro. A crear se ha dicho.
 
 ## Crear un libro
 
+Un libro podrá contener tantos géneros como necesite inscribirse.. El usuario que crea un libro puede borrarlo y editarlo tantas veces como lo desee. Nunca podrá editar o eliminar un libro que no sea el suyo.
+
 ![](https://cloud.githubusercontent.com/assets/19407092/26527859/39dfae32-439d-11e7-84ec-7e0e9e37951e.png)
 
 **Crear un libro desde cero**
 
 ![](https://cloud.githubusercontent.com/assets/19407092/26527860/39e17cb2-439d-11e7-94e0-d5155b7b9021.png)
 
-Para crearlo, debemos indicarle el nombre, nuestro usuario, el género, una portada y por supuesto, una sinopsis que ayude a los usuarios a elegir el libro que más le interese. Automáticamente pasaremos a crear tantos capítulos necesitemos.
+Para crearlo, debemos indicarle el nombre, nuestro usuario, el género, una portada y por supuesto, una sinopsis que ayude a los usuarios a elegir el libro que más le interese. Automáticamente pasaremos a crear tantos capítulos necesitemos, indicando el libro que se está modificando.
 
 ![](https://cloud.githubusercontent.com/assets/19407092/26527863/39e4ee56-439d-11e7-93fb-2da76771396a.png)
 
 ![](https://cloud.githubusercontent.com/assets/19407092/26527864/39e75628-439d-11e7-81ce-9d9aa279627c.png)
 ![](https://cloud.githubusercontent.com/assets/19407092/26527865/39f7551e-439d-11e7-9201-6f438989c809.png)
 
+En esta imagen se puede ver que, el libro que yo, como usuario acabo de crear, puedo borrar, puedo editar todos sus capítulos, pero jamás podré borrar el otro libro que tengo a la izquierda porque no lo he creado yo.
+
+![](https://cloud.githubusercontent.com/assets/19407092/26527868/39f89168-439d-11e7-9eb3-a33938798106.png)
+
 **Subir un libro hecho**
 
+Para subir un libro deberemos seguir los pasos casi de igual manera que para crear un libro desde cero. La diferencia es que aquí podremos incluir el libro ya hecho, es decir, subir por ejemplo un epub o un pdf. De ser así, cualquier usuario puede descargar la obra acabada al instante.
 
-**Borrar un libro**
+![](https://cloud.githubusercontent.com/assets/19407092/26527866/39f7eb46-439d-11e7-8864-57430e73df06.png)
 
-**Descargar un libro**
-
-##Crear un capítulo
-
-**Crear un capítulo**
-
-**Borrar un capítulo**
-
-
-##Visualizador de libros
+![](https://cloud.githubusercontent.com/assets/19407092/26527867/39f8b7c4-439d-11e7-9f62-1018ca8b6a57.png)
 
 
 ##Elementos "deprecated"
