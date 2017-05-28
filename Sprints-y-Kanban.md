@@ -40,6 +40,7 @@ Semana 4:
 - Diseño de la interfície gráfica
 - El usuario puede editar y borrar libros y capítulos
 - Puesta en producción
+- Instalación de un servicio de correo
 
 **Kanban**
 
@@ -55,6 +56,14 @@ Semana 3:
 
 ![](https://cloud.githubusercontent.com/assets/19407082/26502652/e753ac82-423d-11e7-98d7-dabf14e24aac.png)
 
-Semana 4:
+Semana 4 y Kanvan final:
 
-![](https://cloud.githubusercontent.com/assets/19407082/26502642/d0c007fe-423d-11e7-9692-3fd0437723ff.png)
+![](https://cloud.githubusercontent.com/assets/19407092/26527541/5751b2c8-4396-11e7-95c9-752c9cc75107.png)
+
+![](https://cloud.githubusercontent.com/assets/19407092/26527542/5771b686-4396-11e7-98cd-7860054f9dc4.png)
+
+![](https://cloud.githubusercontent.com/assets/19407092/26527543/57773c00-4396-11e7-8108-ec472be05991.png)
+
+![](https://cloud.githubusercontent.com/assets/19407092/26527544/57784398-4396-11e7-9e02-4a5476855e29.png)
+
+![](https://cloud.githubusercontent.com/assets/19407092/26527545/577958be-4396-11e7-8f6b-fd8a9898e9a1.png)
