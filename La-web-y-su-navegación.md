@@ -1,13 +1,6 @@
-**La web responsive**
-
-Booker debía ser responsive, ya que dispone de usuarios que pueden usar diferentes formatos para leer una publicación, por lo que se debe poder leer en móvil, tablet u ordenador. 
-Desde la pagina de entrada hasta la lectura de una publicación pasan por un formato responsive.
-
 **Navegación**
 
 La navegación debía ser simple y directa, y eso es lo que se ha conseguido. Una pagina totalmente gráfica, sencilla e intuitiva.
-
-![](https://cloud.githubusercontent.com/assets/19407092/26528027/5232f9b8-43a1-11e7-9caa-1fe26d922a58.png)
 
 ## Registrarse
 Estosd son los pasos a seguir. Nos inscribimos con nuestro alias y nuestro correo. Enviamos nuestros datos. A continuación, se nos enviará a nuestro correo una url para activar nuestra cuenta. Ya podremos iniciar sesión en Booker.
@@ -61,9 +54,11 @@ Para subir un libro deberemos seguir los pasos casi de igual manera que para cre
 
 ![](https://cloud.githubusercontent.com/assets/19407092/26527867/39f8b7c4-439d-11e7-9f62-1018ca8b6a57.png)
 
+**La web responsive**
 
-## Elementos "deprecated"
+Booker debía ser responsive, ya que dispone de usuarios que pueden usar diferentes formatos para leer una publicación, por lo que se debe poder leer en móvil, tablet u ordenador. 
+Desde la pagina de entrada hasta la lectura de una publicación pasan por un formato responsive.
 
-**Buscador de libros y comentarios en los libros**
+![](https://cloud.githubusercontent.com/assets/19407092/26528027/5232f9b8-43a1-11e7-9caa-1fe26d922a58.png)
 
-Lo que hemos encontrado hasta el momento estaban deprecated con la versión Django 1.11
+
