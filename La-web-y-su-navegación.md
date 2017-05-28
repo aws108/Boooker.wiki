@@ -60,7 +60,7 @@ Para subir un libro deberemos seguir los pasos casi de igual manera que para cre
 ![](https://cloud.githubusercontent.com/assets/19407092/26527867/39f8b7c4-439d-11e7-9f62-1018ca8b6a57.png)
 
 
-##Elementos "deprecated"
+## Elementos "deprecated"
 
 **Buscador de libros y comentarios en los libros**
 
