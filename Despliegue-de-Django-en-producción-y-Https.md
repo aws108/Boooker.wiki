@@ -90,4 +90,15 @@ sudo chown :www-data mysite
 sudo chmod -R 775 static
 sudo chown -R :www-data static
 
-Ya podremos entrar en nuestar web. No obstante, nuestra web tiene un problema, no se ven las imágenes. Esto es porque el servidor no tiene un software apropiado para visualizar las imágenes. Para ello instalaremos Pillow.
+Ya podremos entrar en nuestar web. No obstante, nuestra web tiene un problema, no se ven las imágenes. Esto es porque el servidor no tiene un software apropiado para visualizar las imágenes. Para ello instalaremos Pillow e Image.
+
+_pip install image_
+_pip install Pillow_
+
+Gracias a este software podremos ver las imagenes que contiene nuestra web.
+
+Otro problema que nos encontramos después es cómo enviar un archivo de imagen a través de la web. Para ello existe un software llamado ImageMagik:
+
+_sudo apt-get install libmagickwand-dev_
+
+Ya no tendremos problemas con los formatos de imagen o con los archivos de imagen
