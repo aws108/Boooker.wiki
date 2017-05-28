@@ -1,3 +1,5 @@
+## Django en producción
+
 Para subir todo el proyecto al servidor, lo primero que hay que hacer es instalar todo aquello que necesitamos para que funcione, pero antes de todo, instalaremos el virtualenv. Dentro de esta maquina virtual instalaremos todo.
 
 _sudo pip install virtualenv_
@@ -102,3 +104,10 @@ Otro problema que nos encontramos después es cómo enviar un archivo de imagen 
 _sudo apt-get install libmagickwand-dev_
 
 Ya no tendremos problemas con los formatos de imagen o con los archivos de imagen
+
+## HTTPS
+Como se puede ver arriba, la configuración https está hecha al momento en el que se ha ido haciendo la puesta a punto de Django.
+Para obtener un certificado ssl debemos ir a https://www.startcomca.com/
+Obtener un certificado SSL no nos ha servido de nada porque el certificado no funciona por problemas de confianza. Firefox bloquea cualquier intento de entrar a la web y Chrome te deja pasar bajo la responsabilidad del usuario, advirtiendote de que no es un lugar seguro
+
+![](https://cloud.githubusercontent.com/assets/19407092/26528417/f52619c0-43ab-11e7-8ae1-c18f3054a331.png) 
