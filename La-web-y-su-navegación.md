@@ -7,15 +7,46 @@ Desde la pagina de entrada hasta la lectura de una publicación pasan por un for
 
 La navegación debía ser simple y directa, y eso es lo que se ha conseguido. Una pagina totalmente gráfica, sencilla e intuitiva.
 
-##Registrarse
+## Registrarse
+Estosd son los pasos a seguir. Nos inscribimos con nuestro alias y nuestro correo. Enviamos nuestros datos. A continuación, se nos enviará a nuestro correo una url para activar nuestra cuenta. Ya podremos iniciar sesión en Booker.
 
-##Iniciar sesión
+![](https://cloud.githubusercontent.com/assets/19407092/26527852/39a7ae74-439d-11e7-86f7-2ecff6161416.png)
+
+![](https://cloud.githubusercontent.com/assets/19407092/26527854/39c97d88-439d-11e7-8369-8d7650e544bb.png)
+
+![](https://cloud.githubusercontent.com/assets/19407092/26527855/39cbe492-439d-11e7-9af1-cfc1f1033094.png)
+
+![](https://cloud.githubusercontent.com/assets/19407092/26527856/39ccc952-439d-11e7-932c-94340450397a.png)
+
+## Iniciar sesión
+
+![](https://cloud.githubusercontent.com/assets/19407092/26527857/39d0278c-439d-11e7-8509-07c4574ef83f.png)
+
+![](https://cloud.githubusercontent.com/assets/19407092/26527858/39d0485c-439d-11e7-8116-bdcf51b909dc.png)
+
+Esta última imagen nos indica que ya estamos dentro. A crear se ha dicho.
+
+## Salir
+
+![](https://cloud.githubusercontent.com/assets/19407092/26527853/39c17f8e-439d-11e7-9acc-d266d993c371.png)
 
 ## Crear un libro
 
-**Subir un libro hecho**
+![](https://cloud.githubusercontent.com/assets/19407092/26527859/39dfae32-439d-11e7-84ec-7e0e9e37951e.png)
 
 **Crear un libro desde cero**
+
+![](https://cloud.githubusercontent.com/assets/19407092/26527860/39e17cb2-439d-11e7-94e0-d5155b7b9021.png)
+
+Para crearlo, debemos indicarle el nombre, nuestro usuario, el género, una portada y por supuesto, una sinopsis que ayude a los usuarios a elegir el libro que más le interese. Automáticamente pasaremos a crear tantos capítulos necesitemos.
+
+![](https://cloud.githubusercontent.com/assets/19407092/26527863/39e4ee56-439d-11e7-93fb-2da76771396a.png)
+
+![](https://cloud.githubusercontent.com/assets/19407092/26527864/39e75628-439d-11e7-81ce-9d9aa279627c.png)
+![](https://cloud.githubusercontent.com/assets/19407092/26527865/39f7551e-439d-11e7-9201-6f438989c809.png)
+
+**Subir un libro hecho**
+
 
 **Borrar un libro**
 
