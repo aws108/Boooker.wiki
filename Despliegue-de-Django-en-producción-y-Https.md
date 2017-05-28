@@ -47,7 +47,47 @@ Django a la hora de ponerlo en producción no puede servir imagenes. Para que pu
 
 _sudo python manage.py collectstatic_
 
-Para configurar nuestro servidor hay que ir a configurar el apache2 e inscribir una serie de código:
+Necesitamos modificar nuestro archivo apache para indicarle la carpeta donde estarán las imagenes estáticas
 
 _sudo nano /etc/apache2/sites-enabled/marc-solacom2.conf_
 
+</Directory>
+        Alias /static /ubuntu/Boooker/mysite/static/static-only
+        <Directory /ubuntu/Boooker/mysite/static>
+                Require all granted
+</Directory>
+
+Aquí mismo, para que nuestra web sea segura mediante https le indicaremos que debe pasar por el puesto 443
+
+· Para el uso de https: <VirtualHost *:443>
+
+· Directorio principal donde está alojado nuestro archivo wsgi o Web Server Gateway Interface, que es una especificación para la interfaz universal que hay entre el servidor web y los frameworks de python, como Django.  
+
+_<Directory /ubuntu/Boooker/mysite/mysite>_
+     _<Files wsgi.py>_
+          _Require all granted_
+     _</Files>_
+_</Directory>_
+
+        _WSGIDaemonProcess Boooker python-path=/ubuntu/Boooker/mysite python-home=/ubuntu/Boooker/mysite/myprojectenv_
+        _WSGIProcessGroup Boooker_
+        _WSGIScriptAlias / /ubuntu/Boooker/mysite/mysite/wsgi.py_
+
+Luego incluimos todas las especificaciones que se requieren para hacer de Booker un sitio seguro mediante https
+
+       _ DocumentRoot /var/www/html_
+        _ServerName www.marc-sola.com_
+        _SSLEngine on_
+        _SSLCertificateFile /home/ubuntu/KeyHttps/ApacheServer/2_www.marc-sola.com.crt_
+        _SSLCertificateKeyFile /home/ubuntu/KeyHttps/msola.key_
+        _SSLCertificateChainFile /home/ubuntu/KeyHttps/ApacheServer/1_root_bundle.crt_
+
+A partir de aquí nos hemos ido encontrando problemas con los permisos
+
+sudo chmod 775 db.sqlite3
+sudo chmod 775 mysite
+sudo chown :www-data mysite
+sudo chmod -R 775 static
+sudo chown -R :www-data static
+
+Ya podremos entrar en nuestar web. No obstante, nuestra web tiene un problema, no se ven las imágenes. Esto es porque el servidor no tiene un software apropiado para visualizar las imágenes. Para ello instalaremos Pillow.
