@@ -7,6 +7,8 @@ Desde la pagina de entrada hasta la lectura de una publicación pasan por un for
 
 La navegación debía ser simple y directa, y eso es lo que se ha conseguido. Una pagina totalmente gráfica, sencilla e intuitiva.
 
+![](https://cloud.githubusercontent.com/assets/19407092/26528027/5232f9b8-43a1-11e7-9caa-1fe26d922a58.png)
+
 ## Registrarse
 Estosd son los pasos a seguir. Nos inscribimos con nuestro alias y nuestro correo. Enviamos nuestros datos. A continuación, se nos enviará a nuestro correo una url para activar nuestra cuenta. Ya podremos iniciar sesión en Booker.
 
