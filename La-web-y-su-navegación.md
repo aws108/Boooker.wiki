@@ -7,6 +7,10 @@ Desde la pagina de entrada hasta la lectura de una publicación pasan por un for
 
 La navegación debía ser simple y directa, y eso es lo que se ha conseguido. Una pagina totalmente gráfica, sencilla e intuitiva.
 
+##Registrarse
+
+##Iniciar sesión
+
 ## Crear un libro
 
 **Subir un libro hecho**
